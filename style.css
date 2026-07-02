@@ -1,0 +1,102 @@
+*{
+box-sizing:border- box;
+
+}
+
+
+
+body{
+    background-image: url("fundo.png");
+    background-size: cover;      
+    background-position: center; 
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    margin: 0;
+
+}
+
+
+
+div{
+background:yellow;
+text-align:center;
+padding:20px;
+
+}
+p{
+ font-size:40px;
+text-indent:50px;
+ text-align:justify;
+ margin-bottom:25%;
+ 
+
+}
+
+.medo{
+ text-align:center;
+ font-size:50px;
+ 
+
+}
+
+a.botao1{
+    background: darkgreen;
+    color: white;
+    padding: 50px;
+    text-decoration: none;
+    border: 4px solid greenyellow;
+    border-radius: 5px;
+    margin-right: 500px;
+    margin-left: 50px;
+   
+
+
+}
+
+
+a.botao2{
+    background: pink;
+    color: white;
+    padding: 50px;
+    text-decoration: none;
+    border: 4px solid greenyellow;
+    border-radius: 5px;
+    
+    
+
+}
+
+a.botao3{
+    background: blue;
+    color: white;
+    padding: 50px;
+    text-decoration: none;
+    border: 4px solid greenyellow;
+    border-radius: 5px;
+    margin-right: 500px;
+    margin-left: 50px;
+
+}
+  
+
+a.botao4{
+    background: orange;
+    color: white;
+    padding: 50px;
+    text-decoration: none;
+    border: 4px solid greenyellow;
+    border-radius: 5px;
+    
+    
+
+}
+
+a.botao5{
+    background: darkgreen;
+    color: white;
+    padding: 50px;
+    text-decoration: none;
+    border: 4px solid greenyellow;
+    border-radius: 5px;
+
+}
